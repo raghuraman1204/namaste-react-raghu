@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css" />
+</head>
+<body>
+    <div>before root</div> <!-- This will display -->
+    <div id ="root">
+        <h1>raghu without react</h1>  <!--THIS WILL BE REPLACED AFTER ROOT.RENDER ADDED WITH SOME CONTENT  -->
+    </div>
+    <div>after root</div> <!-- This will display -->
+
+<!-- Create using JS -->
+<!-- <script>
+    const heading = document.createElement("h1"); //To create HTML elements 
+    heading.innerHTML="RAGHU'S FIRST NAMASTE REACT"; // Add content to created HTML Elements.
+    const root = document.getElementById("root");
+    root.appendChild(heading); //to append this child to root div
+</script> -->
+
+<!-- Using React in normal APP -->
+<!-- React CDN -->
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="./App.js"></script>
+
+<!-- <script>
+    const heading = React.createElement("h1",{},"RAGHU REACT RENDER IN CROSS ORGIN JS");
+    const root = ReactDOM.createRoot(document.getElementById("root"))
+    root.render(heading)
+</script>
+ -->
+
+
+</body>
+</html>
